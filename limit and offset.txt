@@ -1,0 +1,47 @@
+CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Grade INT,
+    Class VARCHAR(10)
+);
+INSERT INTO Students (StudentID, Name, Grade, Class) VALUES
+(1, 'Alice', 85, '10A'),
+(2, 'Bob', 90, '10B'),
+(3, 'Charlie', 78, '10A'),
+(4, 'Diana', 92, '10B'),
+(5, 'Eve', 88, '10C'),
+(6, 'Frank', 75, '10A'),
+(7, 'Grace', 95, '10C');
+select * from students;
+-- SELECT * FROM Students
+-- LIMIT 6;
+-- SELECT * FROM Students
+-- LIMIT 5 OFFSET 1;'
+-- SELECT * FROM Students
+-- ORDER BY Grade DESC;
+
+
+-- SELECT * FROM Students
+-- ORDER BY Grade 
+-- LIMIT 5 offset 2;
+-- SELECT * FROM Students
+-- ORDER BY Grade asc
+-- LIMIT 6 offset 2;
+
+SELECT * FROM Students
+ORDER BY Grade;
+
+-- SELECT * FROM Students
+-- ORDER BY Grade
+-- LIMIT 3 offset 2;
+
+-- SELECT * FROM Students
+-- ORDER BY Grade
+-- LIMIT 2, 3;
+
+
+SELECT * FROM Students
+ORDER BY Grade 
+LIMIT 1 
+offset 3; 
+--(rank - 1)

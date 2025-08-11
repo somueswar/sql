@@ -1,0 +1,24 @@
+CREATE TABLE Sales (
+    SaleID INT PRIMARY KEY,
+    Product VARCHAR(50),
+    Category VARCHAR(50),
+    Quantity INT,
+    Price DECIMAL(10,2),
+    SaleDate DATE
+);
+INSERT INTO Sales (SaleID, Product, Category, Quantity, Price, SaleDate) VALUES
+(1, 'Laptop', 'Electronics', 2, 1200.00, '2025-08-01'),
+(2, 'Mouse', 'Electronics', 5, 25.00, '2025-08-02'),
+(3, 'Desk Chair', 'Furniture', 1, 150.00, '2025-08-01'),
+(4, 'Monitor', 'Electronics', 3, 300.00, '2025-08-03'),
+(5, 'Desk', 'Furniture', 2, 200.00, '2025-08-02');
+select * from Sales;
+SELECT Category, SUM(Quantity) AS TotalQuantity
+FROM Sales
+GROUP BY Category;
+SELECT Product, SUM(Quantity * Price) AS TotalSales
+FROM Sales
+GROUP BY Product;
+SELECT SaleDate, COUNT(*) AS NumberOfSales
+FROM Sales
+GROUP BY SaleDate;
